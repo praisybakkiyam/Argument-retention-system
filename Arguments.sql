@@ -1,0 +1,12 @@
+CREATE TABLE `arguments` (
+	`id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`username` VARCHAR(100) NOT NULL COLLATE 'utf16_general_ci',
+	`title` VARCHAR(255) NOT NULL COLLATE 'utf16_general_ci',
+	`content` TEXT(32767) NOT NULL COLLATE 'utf16_general_ci',
+	`created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+	PRIMARY KEY (`id`) USING BTREE
+)
+COLLATE='utf16_general_ci'
+ENGINE=InnoDB
+AUTO_INCREMENT=23
+;
